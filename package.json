@@ -10,12 +10,15 @@
     "type": "git",
     "url": "git+https://github.com/bradley-holt/bradley-npm.git"
   },
-  "keywords": [
-  ],
+  "keywords": [],
   "author": "Bradley Holt <bradley.holt@gmail.com> (https://www.linkedin.com/in/bradleyholt/)",
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/bradley-holt/bradley-npm/issues"
   },
-  "homepage": "https://github.com/bradley-holt/bradley-npm#readme"
+  "homepage": "https://github.com/bradley-holt/bradley-npm#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
 }
