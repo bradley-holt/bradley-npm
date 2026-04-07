@@ -1,6 +1,5 @@
 ```
-$ npm install -g bradley
-$ bradley
+npx bradley
 
 Bradley Holt is a Developer Advocate with IBM (opinions and views are his own)
 
