@@ -1,26 +1,18 @@
 {
   "name": "bradley",
-  "version": "1.0.1",
-  "description": "Developer Advocate with IBM (opinions and views are my own)",
-  "bin": "./index.js",
+  "version": "1.1.0",
+  "description": "Education & Workforce Development @ IBM Quantum (opinions and views are my own)",
+  "bin": {
+    "bradley": "./index.js"
+  },
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bradley-holt/bradley-npm.git"
   },
   "keywords": [
-    "CouchDB",
-    "PouchDB",
-    "offline first",
-    "PHP",
-    "Node.js",
-    "Domain-Driven Design",
-    "author",
-    "speaker",
-    "Developer Advocate",
-    "Developer Relations",
-    "IBM"
   ],
-  "author": "Bradley Holt <bradley.holt@us.ibm.com> (https://ibm.biz/bradley-holt)",
+  "author": "Bradley Holt <bradley.holt@gmail.com> (https://www.linkedin.com/in/bradleyholt/)",
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/bradley-holt/bradley-npm/issues"
