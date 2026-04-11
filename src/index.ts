@@ -1,19 +1,25 @@
 #!/usr/bin/env node
 
 import { Command } from 'commander';
+import fs from 'fs'
+import YAML from 'yaml'
+import wrap from 'word-wrap';
 
 const program = new Command();
 
 program
     .name("bradley")
-    .description("Education & Workforce Development @ IBM Quantum (opinions and views are my own)")
+    .description("A portable, dynamic digital business card and portfolio at the command line.")
     .version("1.1.0")
     .action((str, options) => {
+        const file = fs.readFileSync('./data/data.yaml', 'utf8');
+        const data = YAML.parse(file);
         console.log("");
-        console.log("Bradley Holt leads education and workforce development partnerships for quantum computing at IBM (opinions and views are his own)");
+        console.log(wrap(data.about.bio, {width: 120}));
         console.log("");
-        console.log("LinkedIn: <https://www.linkedin.com/in/bradleyholt>");
-        console.log("GitHub: <https://www.github.com/bradley-holt>");
+        for (const social of data.contact.social) {
+            console.log(`${social.title}: <${social.url}>`);
+        }
     });
 
 program.parse();
