@@ -3,7 +3,10 @@
   "version": "1.1.0",
   "description": "Education & Workforce Development @ IBM Quantum (opinions and views are my own)",
   "bin": {
-    "bradley": "./src/index.ts"
+    "bradley": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
   },
   "type": "module",
   "repository": {
