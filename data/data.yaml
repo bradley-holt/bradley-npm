@@ -1,0 +1,11 @@
+about:
+  bio: >
+    Bradley Holt is a software developer and open source community builder working at IBM. Most recently he built an organic pipeline of Qiskit open source quantum software developers in collaboration with regional consortia, universities, governments, and workforce development professional. He launched the world's largest internship program in the field of quantum computing which, over the course of four summers, directly trained over 400 students at all levels of higher education. He previously led IBM's open source data and AI developer advocacy mission, built a developer community around the offline-first software movement (now often referred to as local-first software), and began a civic tech movement in Vermont in affiliation with Code for America. He enjoys writing and speaking, having delivered well over 50 technical presentations, written over 100 blog posts, articles, and tutorials, and published two books with O'Reilly Media.
+contact:
+  social:
+    -
+      title: "LinkedIn"
+      url: "https://www.linkedin.com/in/bradleyholt"
+    -
+      title: "GitHub"
+      url: "https://www.github.com/bradley-holt"
