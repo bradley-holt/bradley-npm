@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { Command } from 'commander';
+import pkg from '../package.json' with { type: "json"};
 import fs from 'fs'
 import YAML from 'yaml'
 import wrap from 'word-wrap';
@@ -10,7 +11,7 @@ const program = new Command();
 program
     .name("bradley")
     .description("A portable, dynamic digital business card and portfolio at the command line.")
-    .version("1.1.0")
+    .version(pkg.version)
     .action((str, options) => {
         const file = fs.readFileSync('./data/data.yaml', 'utf8');
         const data = YAML.parse(file);
