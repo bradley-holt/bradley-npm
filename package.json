@@ -6,7 +6,8 @@
     "bradley": "./dist/index.js"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "postinstall": "pnpm audit"
   },
   "type": "module",
   "repository": {
