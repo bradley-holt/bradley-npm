@@ -51,6 +51,7 @@ Examples:
 - [ ] Consider ASCII art with an `--ascii` flag that generates a simple ASCII avatar or separator art
 - [ ] Consider formatting such as chalk
 - [ ] Consider shell completion for subcommands and flags (`--format`, `--name`, etc.)
+- [ ] Consider an API in addition to the CLI
 
 ### Not Planned
 
